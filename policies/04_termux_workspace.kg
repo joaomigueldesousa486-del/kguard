@@ -1,0 +1,6 @@
+# KGuard Official Library - Termux Isolated Workspace
+# Uso: Testar scripts desconhecidos sem risco de apagar seus arquivos
+SYS:LOCK
+R:/data/data/com.termux/files/usr
+R:/data/data/com.termux/files/home
+RW:/data/data/com.termux/files/usr/tmp

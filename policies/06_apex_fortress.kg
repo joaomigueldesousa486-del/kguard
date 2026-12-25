@@ -1,0 +1,5 @@
+# KGuard Official Library - APEX Fortress (Maxima Blindagem)
+# Bloqueia rede, escrita, LD_PRELOAD, core dumps e limita processos filhos
+SYS:LOCK
+LIMIT:STRICT
+NS:ISOLATE

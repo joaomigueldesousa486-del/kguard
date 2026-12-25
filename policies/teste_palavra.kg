@@ -1,0 +1,3 @@
+# KGuard Policy (Gerada por Palavras)
+SYS:LOCK
+NET:ALLOW

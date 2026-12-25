@@ -1,0 +1,4 @@
+# KGuard Official Library - Safe Network
+# Uso: Clientes HTTP, scripts de consulta, monitoramento online
+SYS:LOCK
+NET:ALLOW

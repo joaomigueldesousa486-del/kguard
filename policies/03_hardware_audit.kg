@@ -1,0 +1,7 @@
+# KGuard Official Library - Hardware & Telemetry Audit
+# Uso: Termometros de CPU, sensores e diagnostico OEM
+SYS:LOCK
+R:/sys
+R:/proc
+R:/system
+R:/vendor

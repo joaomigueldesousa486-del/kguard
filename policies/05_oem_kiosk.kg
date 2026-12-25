@@ -1,0 +1,7 @@
+# KGuard Official Library - OEM Kiosk & Educational Device
+# Uso: Dispositivos corporativos, totens e tablets educacionais
+SYS:LOCK
+NET:ALLOW
+R:/system
+R:/vendor
+RW:/data/local/tmp
