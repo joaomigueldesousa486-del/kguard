@@ -1,0 +1,10 @@
+# KGuard Master Policy - Gerada por Fusao Modular
+# --- Modulo: 01_cpu_shield.mod ---
+# Camada 1: Blindagem de Processador e Hardware (/sys)
+SYS:LOCK
+# --- Modulo: 02_network_airgap.mod ---
+# Camada 2: Corte de Rede Nao Autorizada (Air-Gap)
+# (Sem NET:ALLOW, o kernel derruba qualquer socket)
+# --- Modulo: 03_anti_tamper.mod ---
+# Camada 3: Protecao contra Exclusao e Espionagem (ptrace/unlink)
+TAMPER:LOCK
